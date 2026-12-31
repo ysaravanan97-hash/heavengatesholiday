@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Traveler Reviews — Heaven Gates Holidays</title>
+    <meta
+      name="description"
+      content="Real trip memories and traveler feedback from Heaven Gates Holidays group tours, hill station escapes, and Strangers Trips."
+    />
+    <meta name="theme-color" content="#0a203e" />
+    <link rel="canonical" href="https://www.heavengatesholidays.com/reviews.html" />
+    <link rel="icon" type="image/jpeg" href="assets/logo/hg-logo.jpg" />
+    <link rel="apple-touch-icon" href="assets/logo/hg-logo.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="reviews">
+    <!-- Header -->
+    <header class="site-header scrolled" id="siteHeader">
+      <div class="container header-inner">
+        <a href="index.html" class="brand" aria-label="Heaven Gates Holidays Home">
+          <img src="assets/logo/hg-logo.jpg" alt="Heaven Gates Holidays Logo" class="brand-logo brand-logo-lg" />
+          <span class="brand-text">
+            <span class="brand-name">Heaven Gates</span>
+            <span class="brand-sub">Holidays</span>
+          </span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="index.html">Home</a>
+          <a href="destinations.html">Destinations</a>
+          <a href="custom-plan.html">Custom Plan</a>
+          <a href="reviews.html" class="active">Reviews</a>
+          <a href="thankyou.html">Thank You</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="tel:+919789368829" class="btn btn-outline-light btn-compact">+91 97893 68829</a>
+          <a href="tel:+918608956120" class="btn btn-outline-light btn-compact">+91 86089 56120</a>
+          <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <line x1="3" y1="7" x2="21" y2="7" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="17" x2="21" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile Navigation">
+      <a href="index.html">Home</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="custom-plan.html">Custom Plan</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="thankyou.html">Thank You</a>
+      <a href="contact.html">Contact</a>
+      <a href="tel:+919789368829" style="color: #f3b74b;">Call +91 97893 68829</a>
+      <a href="tel:+918608956120" style="color: #f3b74b;">Call +91 86089 56120</a>
+    </nav>
+
+    <main>
+      <section class="page-hero">
+        <div class="container page-hero-inner">
+          <div class="breadcrumb">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <span>Reviews</span>
+          </div>
+          <h1>Traveler Reviews</h1>
+          <p>
+            Rate your trip from 1 to 5 stars, share your favorite photo, and post your review directly on this page.
+          </p>
+        </div>
+      </section>
+
+      <!-- Traveler Reviews Wall & Submission -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <span class="eyebrow eyebrow-dark">Traveled With Us?</span>
+              <h2 class="section-title">Traveler Reviews</h2>
+              <p class="section-desc">
+                Rate your trip from 1 to 5 stars and post your review directly on this page.
+              </p>
+            </div>
+            <div class="rating-summary-pill" id="ratingSummaryPill" hidden>
+              <span class="summary-stars" id="summaryStars">★★★★★</span>
+              <strong id="summaryAvg">5.0</strong>
+              <span id="summaryCount">(0 reviews)</span>
+            </div>
+          </div>
+
+          <div class="reviews-layout">
+            <div class="reveal">
+              <form class="inquiry-card" id="reviewForm">
+                <h3>Write a Review</h3>
+                <p>Select your star rating below and click Submit to save it on this page.</p>
+
+                <div class="form-grid">
+                  <div class="form-group full">
+                    <label id="starPickerLabel">Your Rating (1 to 5 Stars) *</label>
+                    <div class="star-picker-wrap">
+                      <div class="star-picker" id="starPicker" role="radiogroup" aria-labelledby="starPickerLabel">
+                        <button type="button" class="star-btn" data-value="1" role="radio" aria-checked="false" aria-label="1 star">★</button>
+                        <button type="button" class="star-btn" data-value="2" role="radio" aria-checked="false" aria-label="2 stars">★</button>
+                        <button type="button" class="star-btn" data-value="3" role="radio" aria-checked="false" aria-label="3 stars">★</button>
+                        <button type="button" class="star-btn" data-value="4" role="radio" aria-checked="false" aria-label="4 stars">★</button>
+                        <button type="button" class="star-btn" data-value="5" role="radio" aria-checked="false" aria-label="5 stars">★</button>
+                      </div>
+                      <span class="star-picker-text" id="starPickerText">Tap a star to rate</span>
+                    </div>
+                    <input type="hidden" id="revRating" value="0" />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="revName">Your Name / Group Name *</label>
+                    <input type="text" id="revName" required placeholder="e.g., Arjun & Friends" />
+                  </div>
+                  <div class="form-group">
+                    <label for="revTrip">Trip You Took</label>
+                    <select id="revTrip"></select>
+                  </div>
+                  <div class="form-group full">
+                    <label for="revDate">Month of Travel</label>
+                    <input type="text" id="revDate" placeholder="e.g., December 2026" />
+                  </div>
+                  <div class="form-group full">
+                    <label for="revPhoto">Upload Trip Photo (Optional)</label>
+                    <div class="photo-upload-row">
+                      <label for="revPhoto" class="btn btn-navy btn-upload">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <rect x="3" y="3" width="18" height="18" rx="3" />
+                          <circle cx="8.5" cy="8.5" r="1.5" />
+                          <polyline points="21 15 16 10 5 21" />
+                        </svg>
+                        Add Trip Photo
+                      </label>
+                      <input type="file" id="revPhoto" accept="image/*" hidden />
+                      <span class="upload-hint" id="revPhotoHint">JPG, PNG or WebP — share your best trip moment</span>
+                    </div>
+                    <div class="upload-preview" id="revPhotoPreview" hidden>
+                      <img id="revPhotoImg" src="" alt="Selected trip photo preview" />
+                      <button type="button" class="remove-photo-btn" id="revPhotoRemove" aria-label="Remove photo">Remove</button>
+                    </div>
+                  </div>
+                  <div class="form-group full">
+                    <label for="revText">Your Review *</label>
+                    <textarea id="revText" rows="4" required placeholder="Tell us about your stay, coordinator, sights, campfire, or favorite moment..."></textarea>
+                  </div>
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-gold">Submit &amp; Save Review</button>
+                  <button type="button" class="btn btn-whatsapp" id="revWaBtn">Also Send via WhatsApp</button>
+                </div>
+                <div class="review-toast" id="reviewToast" role="status" aria-live="polite" hidden></div>
+                <p class="review-storage-note">
+                  Reviews submitted here are saved immediately in this browser so they stay visible on this page.
+                </p>
+              </form>
+            </div>
+
+            <div class="reveal">
+              <div class="saved-reviews-list" id="savedReviewsList"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="brand" style="margin-bottom: 14px;">
+              <img src="assets/logo/hg-logo.jpg" alt="Heaven Gates Holidays Logo" class="brand-logo brand-logo-lg" />
+              <span class="brand-text">
+                <span class="brand-name">Heaven Gates Holidays</span>
+                <span class="brand-sub">Explore the World</span>
+              </span>
+            </div>
+            <p style="font-size: 0.88rem; max-width: 320px; margin: 0;">
+              Your gateway to amazing destinations across South India, Himachal Pradesh, and Thailand.
+            </p>
+          </div>
+
+          <div>
+            <h4 class="footer-title">Popular Trips</h4>
+            <ul class="footer-list">
+              <li><a href="destinations.html?pkg=munnar">Munnar Package</a></li>
+              <li><a href="destinations.html?pkg=goa">Goa Holidays</a></li>
+              <li><a href="destinations.html?pkg=manali">Kullu Manali Escape</a></li>
+              <li><a href="destinations.html?pkg=thailand">Thailand: Pattaya + Bangkok</a></li>
+              <li><a href="destinations.html?pkg=dandeli">Dandeli Jungle Trails</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="footer-title">Pages</h4>
+            <ul class="footer-list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="destinations.html">Destinations</a></li>
+              <li><a href="custom-plan.html">Custom Plan</a></li>
+              <li><a href="reviews.html">Reviews</a></li>
+              <li><a href="thankyou.html">Thank You</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="footer-title">Contact</h4>
+            <ul class="footer-list">
+              <li><a href="tel:+919789368829">+91 97893 68829</a></li>
+              <li><a href="tel:+918608956120">+91 86089 56120</a></li>
+              <li><a href="mailto:heavengatesholidays@gmail.com">heavengatesholidays@gmail.com</a></li>
+              <li><a href="https://www.heavengatesholidays.com">www.heavengatesholidays.com</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 Heaven Gates Holidays. All rights reserved.</span>
+          <span>Seasonal rates &amp; sightseeing subject to local conditions and availability.</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a
+      href="https://wa.me/919789368829?text=Hi%20Heaven%20Gates%20Holidays%2C%20I%27d%20like%20to%20share%20my%20trip%20review!"
+      target="_blank"
+      rel="noopener"
+      class="fab-wa"
+      aria-label="Chat on WhatsApp"
+    >
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.48 0 .14 5.34.14 11.92c0 2.1.55 4.15 1.6 5.96L0 24l6.3-1.65a11.86 11.86 0 005.76 1.47h.01c6.58 0 11.92-5.34 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42zM12.07 21.8h-.01a9.86 9.86 0 01-5.02-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.88 9.88 0 01-1.52-5.25c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.82 9.82 0 012.9 7c0 5.46-4.44 9.88-9.9 9.88zm5.43-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+      </svg>
+    </a>
+
+    <script src="data/packages.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
